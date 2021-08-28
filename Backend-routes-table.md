@@ -5,3 +5,5 @@
 | POST  | Posts  | CREATE | /posts |
 | GET  | Posts  | INDEX | /posts |
 | GET  | Posts  | SHOW | /posts/:id |
+| DELETE  | Posts  | DESTROY | /posts/:id |
+| PUT  | Posts  | UPDATE | /posts/:id |
