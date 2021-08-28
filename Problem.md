@@ -6,4 +6,4 @@
 **Textile Waste:**  According to the World Resources Institute, it takes 2,700 liters of water to make one cotton shirt. And when consumers throw away clothing in the garbage, not only does it waste money and resources, but it can take 200+ years for the materials to decompose in a landfill. During the decomposition process, textiles generate greenhouse methane gas and leach toxic chemicals and dyes into the groundwater and our soil. 
 
 **Conclusion:**
-In conclusion, without the proper knowledge of decomposing our wastes this affected our lives but also our environment, and these causes such as global warming, polluted soil, water and disrupt our ecosystem.
+In conclusion, without the proper knowledge of decomposing our wastes, this will affect our lives but also our environment, and these causes such as global warming, polluted soil, water and disrupt our ecosystem.
