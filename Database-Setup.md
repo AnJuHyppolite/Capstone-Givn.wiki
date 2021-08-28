@@ -18,3 +18,10 @@ POSTS:
 | photo  | VARCHAR(20)  | not null |
 | content  | VARCHAR(100)  | not null | 
 | user_id  | INT  | f_key: ref (users.id) |
+
+PHOTOS:
+ 
+| Column Name  | Datatype | Constraints | 
+| ------------- | ------------- | ------------- |
+| Photo  | VARCHAR(50)  | not null |
+| post_id  | INT  | f_key: ref (posts.id) |
