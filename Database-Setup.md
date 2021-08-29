@@ -24,6 +24,7 @@ TRANSACTIONS:
 
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
+| time | TEXT | not null |
 | giver_id  | INT  | f_key: ref (users.id)  |
 | getter_id | INT | f_key: ref (users.id) |
 | post_id  | INT  | f_key: ref (posts.id) |
