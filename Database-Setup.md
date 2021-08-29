@@ -15,8 +15,6 @@ POSTS:
 | location  | TEXT  | not null |
 | content  | VARCHAR(100)  | not null | 
 | category  | VARCHAR(20)  | not null | 
-| photo  | VARCHAR(20)  | not null |
-| content  | VARCHAR(100)  | not null | 
 | user_id  | INT  | f_key: ref (users.id) |
 
 PHOTOS:
