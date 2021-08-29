@@ -24,6 +24,8 @@ TRANSACTIONS:
 
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
+| seller  | TEXT  | not null  |
+| buyer  | TEXT | not null |
 | post_id  | INT  | f_key: ref (posts.id) |
 
 PHOTOS:
