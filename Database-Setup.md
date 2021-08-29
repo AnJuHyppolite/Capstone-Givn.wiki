@@ -23,6 +23,7 @@ POSTS:
 TRANSACTIONS:
 
 | Column Name  | Datatype | Constraints | 
+| ------------- | ------------- | ------------- |
 | post_id  | INT  | f_key: ref (posts.id) |
 
 PHOTOS:
