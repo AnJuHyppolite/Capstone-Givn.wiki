@@ -15,10 +15,11 @@ ITEMS:
 | ------------- | ------------- | ------------- |
 | title  | VARCHAR(50)  | not null |
 | description  | VARCHAR(100)  | not null | 
-| category  | VARCHAR(20)  | not null |
+| category  | VARCHAR(30)  | not null |
 | location  | TEXT  | not null |
 | created_at | TEXT | not null |
 | status | TEXT | not null |
+| expiration | INT | not null |
 | giver_id  | INT  | f_key: ref (users.id) |
 
 TRANSACTIONS:
@@ -28,6 +29,14 @@ TRANSACTIONS:
 | time | TEXT | not null |
 | getter_id | INT | f_key: ref (users.id) |
 | item_id  | INT  | f_key: ref (items.id) |
+
+CATEGORIES:
+| Column Name  | Datatype | Constraints | 
+| ------------- | ------------- | ------------- |
+| category | VARCHAR(30) | not null |
+| item_id  | INT  | f_key: ref (items.id) |
+
+
 
 PHOTOS:
  
