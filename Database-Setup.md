@@ -5,8 +5,8 @@ USERS:
 | email |	VARCHAR(100)	| unique |
 | pw_hash	| TEXT	| not null|
 | display_name  | VARCHAR(100)  | not null | 
-| address  | VARCHAR(100)  | f_key: ref (firebase.userID) | 
-
+| address  | VARCHAR(100)  | | 
+f_key: ref (firebase.userID) 
 
 POSTS:
 
