@@ -1,4 +1,4 @@
-( we will be using firebase for to keep track of users, emails and passwords. We will also use a local table for users for a few optional field)
+( we will be using firebase for to keep track of users, emails and passwords. We will also use a local table for users for a few optional fields)
 
 USERS:
 
