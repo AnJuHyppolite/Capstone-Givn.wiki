@@ -17,7 +17,8 @@ POSTS:
 | description  | VARCHAR(100)  | not null | 
 | category  | VARCHAR(20)  | not null |
 | location  | TEXT  | not null |
-| status | TEXT | not null |
+| getter_id | INT | f_key: ref (users.id) |
+| parent_post_id | INT | |
 | user_id  | INT  | f_key: ref (users.id) |
 
 TRANSACTIONS:
