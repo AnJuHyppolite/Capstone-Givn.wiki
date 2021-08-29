@@ -17,7 +17,13 @@ POSTS:
 | description  | VARCHAR(100)  | not null | 
 | category  | VARCHAR(20)  | not null |
 | location  | TEXT  | not null |
+| status | TEXT | not null |
 | user_id  | INT  | f_key: ref (users.id) |
+
+TRANSACTIONS:
+
+| Column Name  | Datatype | Constraints | 
+| post_id  | INT  | f_key: ref (posts.id) |
 
 PHOTOS:
  
