@@ -9,7 +9,7 @@ USERS:
 | address  | VARCHAR(100)  | | 
 
 
-POSTS:
+ITEMS:
 
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
@@ -17,22 +17,21 @@ POSTS:
 | description  | VARCHAR(100)  | not null | 
 | category  | VARCHAR(20)  | not null |
 | location  | TEXT  | not null |
-| getter_id | INT | f_key: ref (users.id) |
-| parent_post_id | INT | |
-| user_id  | INT  | f_key: ref (users.id) |
+| created_at | TEXT | not null |
+| status | TEXT | not null |
+| giver_id  | INT  | f_key: ref (users.id) |
 
 TRANSACTIONS:
 
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
 | time | TEXT | not null |
-| giver_id  | INT  | f_key: ref (users.id)  |
 | getter_id | INT | f_key: ref (users.id) |
-| post_id  | INT  | f_key: ref (posts.id) |
+| item_id  | INT  | f_key: ref (items.id) |
 
 PHOTOS:
  
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
 | photo_url  | VARCHAR(50)  | not null |
-| post_id  | INT  | f_key: ref (posts.id) |
+| item_id  | INT  | f_key: ref (items.id) |
