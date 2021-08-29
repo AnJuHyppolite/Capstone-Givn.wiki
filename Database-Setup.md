@@ -24,13 +24,13 @@ TRANSACTIONS:
 
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
-| giver  | INT  | f_key: ref (users.id)  |
-| getter | INT | f_key: ref (users.id) |
+| giver_id  | INT  | f_key: ref (users.id)  |
+| getter_id | INT | f_key: ref (users.id) |
 | post_id  | INT  | f_key: ref (posts.id) |
 
 PHOTOS:
  
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
-| Photo  | VARCHAR(50)  | not null |
+| photo_url  | VARCHAR(50)  | not null |
 | post_id  | INT  | f_key: ref (posts.id) |
