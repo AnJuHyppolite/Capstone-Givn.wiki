@@ -6,7 +6,7 @@ USERS:
 | pw_hash	| TEXT	| not null|
 | display_name  | VARCHAR(100)  | not null | 
 | address  | VARCHAR(100)  | | 
-f_key: ref (firebase.userID) 
+
 
 POSTS:
 
