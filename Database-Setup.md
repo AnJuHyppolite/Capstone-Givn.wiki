@@ -5,7 +5,7 @@ USERS:
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
 | email |	VARCHAR(50)	| unique |
-| display_name  | VARCHAR(20)  |  | 
+| display_name  | VARCHAR(30)  |  | 
 | address  | VARCHAR(100)  | | 
 
 
