@@ -14,7 +14,7 @@ ITEMS:
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
 | title  | VARCHAR(50)  | not null |
-| description  | VARCHAR(100)  | not null | 
+| description  | TEXT  | not null | 
 | location  | TEXT  | not null |
 | created_at | TEXT | not null |
 | status | TEXT | not null |
