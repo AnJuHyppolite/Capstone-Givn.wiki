@@ -7,6 +7,7 @@ USERS:
 | email |	VARCHAR(50)	| unique |
 | display_name  | VARCHAR(30)  |  | 
 | address  | VARCHAR(100)  | | 
+| score | INT | not null |
 
 
 ITEMS:
@@ -18,7 +19,8 @@ ITEMS:
 | location  | TEXT  | not null |
 | created_at | TEXT | not null |
 | status | TEXT | not null |
-| expiration | INT | not null |
+| is_biodegradable | BOOLEAN | not null | 
+| expiration | INT | not null default 0 |
 | giver_id  | INT  | f_key: ref (users.id) |
 
 TRANSACTIONS:
@@ -34,6 +36,7 @@ CATEGORIES:
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
 | name | VARCHAR(30) | not null |
+| points | INT | not null |
 
 CATEGORY_ITEMS:
 | Column Name  | Datatype | Constraints | 
