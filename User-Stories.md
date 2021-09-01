@@ -12,12 +12,14 @@
 > 3. The user should also be able to add pictures of the item.
 > 4. The user should be able to provide location of the item.
 > 5. The user should be able to edit/delete items.
+> 6. User should be able to see an informational facts of how giving used items will help save the planet.
 
 ### The User should be able to view items in GET.
 > 1. When the user selects GET, the user will be able to select location first.
 > 2. When the user selects the location, the user should be able to select the category of the item they are looking for.
 > 3. Once the user selects a category, they should be able to search up the item, and matches with posts including said item should appear.
 > 4. User should be able to click on item, view description, and view pictures.
+> 5. User should be able to see an informational facts of how getting used items will help save the planet.
 
 ### The User should be able to communicate with other Users.
 > 1. The user should be able to send messages to users who are giving away items.
