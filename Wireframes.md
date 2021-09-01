@@ -6,4 +6,4 @@
 
 ## Index / Posts
 
-![Givn Index Page](https://i.imgur.com/FtfGAUk.png)
+![Givn Index Page](https://i.imgur.com/WNgOCLV.png)
