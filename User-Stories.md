@@ -5,6 +5,7 @@
 > 2. If the user is signing up, the user has the option to either sign up my email, or sign up by facebook or google (if applicable)
 > 3. If the user is signing up, the user will receive verification email to verify their email
 > 4. Once the user is logged in, the user will have an option to select either GIVE or GET
+> 5. The user will be able to see the purpose of Givn, which is a site that aims to reduce food waste, electronic waste, and textile waste by giving away items instead of discarding them.
 
 ### The User should be able to set items to GIVE.
 > 1. If the user selects GIVE, the user will be able to select a category of what item they are selling.
