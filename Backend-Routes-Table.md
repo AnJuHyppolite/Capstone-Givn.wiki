@@ -12,3 +12,4 @@
 | PUT | User_items | UPDATE | /users/:user_id/items/:item_id|
 | POST | User_items | CREATE | /users/:user_id/items|
 | DELETE | User_items | DESTROY | /users/:user_id/items/:item_id|
+| GET | transactions | INDEX | /users/:user_id/transactions |
